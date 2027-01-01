@@ -1,0 +1,6 @@
+{
+  "name": "WordPath",
+  "description": "A playful, Duolingo-style daily Bible reading app following the complete 360-day 2027 NKJV reading plan with streak tracking, XP, interactive check-ins, and daily reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

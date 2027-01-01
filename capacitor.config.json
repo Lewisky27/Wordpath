@@ -1,0 +1,9 @@
+{
+  "appId": "com.wordpath.bible2027",
+  "appName": "WordPath",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
